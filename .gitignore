@@ -1,0 +1,12 @@
+# Build output
+bin/
+obj/
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
+
+# Reports
+Reports/
